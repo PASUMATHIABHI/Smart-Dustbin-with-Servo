@@ -1,8 +1,8 @@
 # Smart Dustbin with Servo
 
-- **Intern ID:** [your intern ID]
-- **Full Name:** [your full name]
-- **No. of Weeks:** [number of weeks]
+- **Intern ID:** [CIS743]
+- **Full Name:** [ABHISHEIK KUMAR R T]
+- **No. of Weeks:** [1 week]
 - **Project Name:** Smart Dustbin with Servo
 - **Project Scope:** Open a dustbin lid without touch, using an HC-SR04 sensor and a servo motor on an Arduino Uno. Built for the Wokwi simulator.
 
