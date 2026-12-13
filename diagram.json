@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "author": "Abhisheik",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-arduino-uno",
+      "id": "uno",
+      "top": 200,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-hc-sr04",
+      "id": "us",
+      "top": 0,
+      "left": 0,
+      "attrs": {
+        "distance": "100"
+      }
+    },
+    {
+      "type": "wokwi-servo",
+      "id": "sv",
+      "top": 40,
+      "left": 250,
+      "attrs": {}
+    }
+  ],
+  "connections": [
+    [
+      "us:VCC",
+      "uno:5V",
+      "red",
+      []
+    ],
+    [
+      "us:TRIG",
+      "uno:9",
+      "green",
+      []
+    ],
+    [
+      "us:ECHO",
+      "uno:10",
+      "blue",
+      []
+    ],
+    [
+      "us:GND",
+      "uno:GND.2",
+      "black",
+      []
+    ],
+    [
+      "sv:V+",
+      "uno:5V",
+      "red",
+      []
+    ],
+    [
+      "sv:GND",
+      "uno:GND.3",
+      "black",
+      []
+    ],
+    [
+      "sv:PWM",
+      "uno:6",
+      "gold",
+      []
+    ],
+    [
+      "uno:1",
+      "$serialMonitor:RX",
+      "",
+      []
+    ],
+    [
+      "uno:0",
+      "$serialMonitor:TX",
+      "",
+      []
+    ]
+  ]
+}
